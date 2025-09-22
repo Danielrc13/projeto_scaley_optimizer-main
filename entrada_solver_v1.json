@@ -1,0 +1,127 @@
+{
+    "configuracao_geral": {
+        "periodo_inicio": "2025-07-07",
+        "periodo_fim": "2025-07-08",
+        "regras_negocio": {
+            "min_descanso_entre_turnos_horas": 8,
+            "max_horas_semanais": 44,
+            "max_horas_mensais": 180,
+            "max_dias_trabalho_consecutivos": 6
+        }
+    },
+    "cargos_funcoes": [
+        {
+            "id_cargo_funcao": 1,
+            "nome_cargo_funcao": "ENFERMEIRO_PADRAO"
+        }
+    ],
+    "turnos_padrao": [
+        {
+            "id_turno_padrao": 2,
+            "descricao": "Plantão Delta Noite (20-23h)",
+            "hora_inicio": "20:00",
+            "hora_fim": "23:00",
+            "duracao_horas": 3
+        },
+        {
+            "id_turno_padrao": 21,
+            "descricao": "Plantão Alfa Dia (07-19h)",
+            "hora_inicio": "07:00",
+            "hora_fim": "19:00",
+            "duracao_horas": 12
+        },
+        {
+            "id_turno_padrao": 22,
+            "descricao": "Plantão Beta Tarde (13-20h)",
+            "hora_inicio": "13:00",
+            "hora_fim": "20:00",
+            "duracao_horas": 7
+        },
+        {
+            "id_turno_padrao": 23,
+            "descricao": "Plantão Charlie Manhã Curto (08-12h)",
+            "hora_inicio": "08:00",
+            "hora_fim": "12:00",
+            "duracao_horas": 4
+        },
+        {
+            "id_turno_padrao": 24,
+            "descricao": "Vigília Principal (22:00-10:00)",
+            "hora_inicio": "22:00",
+            "hora_fim": "10:00",
+            "duracao_horas": 12
+        },
+        {
+            "id_turno_padrao": 25,
+            "descricao": "Plantão Manhã Cedo (06:00-12:00)",
+            "hora_inicio": "06:00",
+            "hora_fim": "12:00",
+            "duracao_horas": 6
+        }
+    ],
+    "usuarios": [
+        {
+            "id_usuario": 1,
+            "nome": "Fulano de Tal Teste",
+            "cargos_habilitados": null,
+            "disponibilidade": [],
+            "preferencias": []
+        },
+        {
+            "id_usuario": 21,
+            "nome": "João Piloto de Testes (Nome Atualizado)",
+            "cargos_habilitados": [
+                1
+            ],
+            "disponibilidade": [],
+            "preferencias": []
+        },
+        {
+            "id_usuario": 41,
+            "nome": "Usuário Simples Teste",
+            "cargos_habilitados": null,
+            "disponibilidade": [],
+            "preferencias": []
+        }
+    ],
+    "necessidades_de_pessoal": [
+        {
+            "data_ocorrencia": "2025-07-07",
+            "id_turno_padrao": 2,
+            "id_unidade": null,
+            "id_cargo_funcao": 1,
+            "quantidade_necessaria": 1,
+            "observacoes": null
+        },
+        {
+            "data_ocorrencia": "2025-07-07",
+            "id_turno_padrao": 21,
+            "id_unidade": null,
+            "id_cargo_funcao": 1,
+            "quantidade_necessaria": 1,
+            "observacoes": null
+        },
+        {
+            "data_ocorrencia": "2025-07-08",
+            "id_turno_padrao": 21,
+            "id_unidade": null,
+            "id_cargo_funcao": 1,
+            "quantidade_necessaria": 1,
+            "observacoes": null
+        },
+        {
+            "data_ocorrencia": "2025-07-08",
+            "id_turno_padrao": 25,
+            "id_unidade": null,
+            "id_cargo_funcao": 1,
+            "quantidade_necessaria": 1,
+            "observacoes": null
+        }
+    ],
+    "escalas_fixas_pre_existentes": [],
+    "ponderacao_objetivos": {
+        "peso_custo": 0,
+        "peso_preferencias": 0,
+        "peso_balanceamento_carga": 0
+    }
+}
